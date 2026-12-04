@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>帳戶與資料刪除說明 Account &amp; Data Deletion - 打卡管理系統 (HRMS Kiosk)</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --primary: #1565c0;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --accent-bg: #eff6ff;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 28px 16px;
+    }
+    main {
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 28px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      color: var(--primary);
+    }
+    .meta {
+      margin: 4px 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    .lang-nav {
+      display: flex;
+      gap: 12px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+    .lang-nav a {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #e8eef7;
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .step-box {
+      background: var(--accent-bg);
+      border-left: 4px solid var(--primary);
+      padding: 16px 20px;
+      border-radius: 10px;
+      margin: 18px 0 24px;
+    }
+    .warning-box {
+      background: var(--danger-bg);
+      border-left: 4px solid var(--danger);
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin: 16px 0 24px;
+      font-size: 0.95rem;
+    }
+    .cta-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+      color: #111827;
+    }
+    ol, ul {
+      padding-left: 22px;
+      margin: 8px 0 16px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 24px;
+      font-size: 0.94rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f8fafc;
+      color: #111827;
+      font-weight: 700;
+    }
+    code {
+      background: #f3f4f6;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    hr.section-divider {
+      border: 0;
+      border-top: 2px dashed var(--border);
+      margin: 40px 0;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    a {
+      color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>帳戶與資料刪除說明 / Account &amp; Data Deletion</h1>
+      <p class="meta"><strong>應用程式名稱 / App Name：</strong>打卡管理系統 (HRMS Kiosk)（Package ID: <code>com.jw.hrms.kiosk</code>）</p>
+      <p class="meta"><strong>開發人員 / Developer：</strong>minjimwu</p>
+      <p class="meta"><strong>聯絡信箱 / Support Email：</strong><a href="mailto:minjimwu@gmail.com">minjimwu@gmail.com</a></p>
+      <p class="meta"><strong>生效日期 / Effective Date：</strong>2026-12-04</p>
+      <div class="lang-nav">
+        <a href="#zh-tw">繁體中文刪除步驟</a>
+        <a href="#en">English Instructions</a>
+        <a href="./hrms-kiosk.html">查看完整隱私權政策 / Privacy Policy</a>
+      </div>
+    </header>
+
+    <section id="zh-tw">
+      <h2>一、如何要求刪除您的帳戶與資料（操作步驟）</h2>
+      <p>
+        本應用程式 <strong>打卡管理系統 (HRMS Kiosk)</strong> 由開發人員 <strong>minjimwu</strong> 提供。您可依據需求，於 <strong>App 內即時刪除個別員工與裝置資料</strong>，或<strong>寄信申請永久刪除整個公司註冊帳戶與所有歷史紀錄</strong>：
+      </p>
+
+      <div class="step-box">
+        <strong>方式 A：於 App 內即時刪除個別員工資料或解除設備綁定（立即生效）</strong>
+        <ol>
+          <li>開啟「<strong>打卡管理系統</strong>」並點擊右上角「<strong>管理</strong>」，輸入管理 PIN 碼進入管理後台。</li>
+          <li><strong>刪除單一員工及生物特徵資料：</strong>進入左側「<strong>員工與臉部管理</strong>」→ 點選該員工「編輯／詳情」→ 點擊「<strong>刪除員工與所有生物特徵資料</strong>」（或單張刪除「臉部辨識照片」）。系統會立即從雲端與同步裝置永久移除。</li>
+          <li><strong>清除本機快取並解除裝置綁定：</strong>進入「<strong>系統設定</strong>」→ 點擊「<strong>解除設備綁定並登出</strong>」，即立即撤銷設備權杖並清除該裝置上的員工臉部快取與離線佇列。</li>
+        </ol>
+      </div>
+
+      <div class="step-box">
+        <strong>方式 B：要求永久刪除整個註冊公司帳戶與全部雲端資料（7 個工作日內完成）</strong>
+        <ol>
+          <li>由貴公司授權管理員透過註冊或聯絡用電子信箱寄信至：<a href="mailto:minjimwu@gmail.com">minjimwu@gmail.com</a>。</li>
+          <li>信件主旨請填寫：<code>[刪除帳戶] 打卡管理系統 HRMS Kiosk - 公司代碼</code>。</li>
+          <li>信件內文請提供：<strong>公司代碼（Company Code）</strong>、<strong>公司名稱</strong>與<strong>管理員帳號</strong>以便核對權限。</li>
+          <li>我們確認授權身分後，將於 <strong>7 個工作日內</strong>從雲端資料庫（Cloudflare D1）與物件儲存（Cloudflare R2）永久清除貴公司帳戶與所有關聯資料，並回信通知確認完成。</li>
+        </ol>
+        <a class="cta-btn" href="mailto:minjimwu@gmail.com?subject=%5B%E5%88%AA%E9%99%A4%E5%B8%B3%E6%88%B6%5D%20%E6%89%93%E5%8D%A1%E7%AE%A1%E7%90%86%E7%B3%BB%E7%B5%B1%20HRMS%20Kiosk&body=%E8%AB%8B%E5%8D%94%E5%8A%A9%E6%B0%B8%E4%B9%85%E5%88%AA%E9%99%A4%E4%BB%A5%E4%B8%8B%E5%85%AC%E5%8F%B8%E5%B8%B3%E6%88%B6%E8%88%87%E6%89%80%E6%9C%89%E8%B3%87%E6%96%99%EF%BC%9A%0A-%20%E5%85%AC%E5%8F%B8%E4%BB%A3%E7%A2%BC%EF%BC%88Company%20Code%EF%BC%89%EF%BC%9A%0A-%20%E5%85%AC%E5%8F%B8%E5%90%8D%E7%A8%B1%EF%BC%9A%0A-%20%E7%AE%A1%E7%90%86%E5%93%A1%E5%B8%B3%E8%99%9F%EF%BC%9A">透過電子郵件申請刪除帳戶</a>
+      </div>
+
+      <h2>二、刪除與保留之資料類型及保留期限說明</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>資料類型</th>
+            <th>刪除或保留處理方式</th>
+            <th>額外保留期限</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>公司帳戶與管理員登入憑證</strong><br>（公司代碼、帳號、雜湊密碼／PIN、分店與設備綁定權杖）</td>
+            <td><strong>永久刪除</strong>（於完成身份驗證後徹底自伺服器移除）</td>
+            <td><strong>無額外保留（0 天）</strong></td>
+          </tr>
+          <tr>
+            <td><strong>員工基本資料與個人檔案</strong><br>（姓名、員工編號、部門、在職狀態、大頭照）</td>
+            <td><strong>永久刪除</strong>（含 App 內單筆刪除員工或整間公司刪除）</td>
+            <td><strong>無額外保留（0 天）</strong></td>
+          </tr>
+          <tr>
+            <td><strong>臉部辨識照片與 512 維生物特徵向量</strong><br>（註冊臉部照、特徵向量、打卡確認現場快照）</td>
+            <td><strong>永久刪除</strong>（自 Cloudflare R2 與 D1 移除，且同步撤銷設備快取）</td>
+            <td><strong>無額外保留（0 天）</strong></td>
+          </tr>
+          <tr>
+            <td><strong>出缺勤打卡紀錄、日結快照與稽核日誌</strong></td>
+            <td><strong>永久刪除</strong>（隨刪除員工或刪除公司帳戶一併永久清除）</td>
+            <td><strong>無額外保留（0 天）</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="warning-box">
+        <strong>提醒雇主／管理員：</strong>資料一經永久刪除後無法復原。依據各地勞動法規（如台灣《勞動基準法》規定雇主應保存勞工出勤紀錄 5 年），請務必於申請刪除公司帳戶前，先透過 App 管理後台「<strong>資料匯出（Excel .xlsx）</strong>」或管理網頁下載並自行留存所需考勤報表。
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section id="en">
+      <h2>1. Steps to Request Account &amp; Data Deletion</h2>
+      <p>
+        <strong>HRMS Kiosk (打卡管理系統)</strong> is developed and published by <strong>minjimwu</strong>. Authorized administrators and users can delete individual employee biometric/attendance records immediately inside the app, or request full organization account deletion via email:
+      </p>
+
+      <div class="step-box">
+        <strong>Option A: Immediate In-App Deletion (Employees, Face Data &amp; Device Binding)</strong>
+        <ol>
+          <li>Open <strong>HRMS Kiosk</strong>, tap <strong>Admin (管理)</strong> in the top-right corner, and enter the Admin PIN.</li>
+          <li><strong>Delete an employee and all biometric data:</strong> Go to <strong>Employee &amp; Face Management (員工與臉部管理)</strong> → select the employee → tap <strong>Delete Employee &amp; All Biometric Data (刪除員工與所有生物特徵資料)</strong> (or delete individual face photos). All associated records are purged immediately.</li>
+          <li><strong>Wipe local device cache:</strong> Go to <strong>Settings (系統設定)</strong> → tap <strong>Unbind Device &amp; Log Out (解除設備綁定並登出)</strong> to revoke the device token and erase all cached templates and offline queue data on the device.</li>
+        </ol>
+      </div>
+
+      <div class="step-box">
+        <strong>Option B: Full Organization Account &amp; Cloud Data Deletion (Within 7 Business Days)</strong>
+        <ol>
+          <li>Send an email from an authorized company administrator account to <a href="mailto:minjimwu@gmail.com">minjimwu@gmail.com</a>.</li>
+          <li>Use the subject line: <code>[Account Deletion] HRMS Kiosk - &lt;Company Code&gt;</code>.</li>
+          <li>Include your <strong>Company Code</strong>, <strong>Company Name</strong>, and <strong>Admin Username</strong> for verification.</li>
+          <li>Once verified, all organization data will be permanently deleted from our cloud database (Cloudflare D1) and object storage (Cloudflare R2) within <strong>7 business days</strong>, followed by a confirmation reply.</li>
+        </ol>
+      </div>
+
+      <h2>2. Data Types Deleted vs. Retained &amp; Retention Period</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>Action Upon Deletion</th>
+            <th>Additional Retention Period</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Organization &amp; Admin Credentials</strong><br>(Company code, username, hashed password/PIN, device tokens)</td>
+            <td><strong>Permanently Deleted</strong></td>
+            <td><strong>None (0 days)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Employee Profiles</strong><br>(Name, employee code, department, status, avatar)</td>
+            <td><strong>Permanently Deleted</strong></td>
+            <td><strong>None (0 days)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Face Photos &amp; Facial Embeddings</strong><br>(Registered face photos, 512-d vectors, punch snapshots)</td>
+            <td><strong>Permanently Deleted</strong> from Cloudflare D1 &amp; R2</td>
+            <td><strong>None (0 days)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Attendance Records, Daily Snapshots &amp; Audit Logs</strong></td>
+            <td><strong>Permanently Deleted</strong></td>
+            <td><strong>None (0 days)</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="warning-box">
+        <strong>Important Notice for Employers:</strong> Permanent deletion cannot be undone. Before requesting full company account deletion, please use the <strong>Export (.xlsx)</strong> feature inside the Admin panel or Web Portal to back up any attendance records required for statutory labor law compliance.
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 minjimwu &middot; <a href="./hrms-kiosk.html">隱私權政策 / Privacy Policy</a> &middot; <a href="./index.html">All App Policies</a> &middot; <a href="mailto:minjimwu@gmail.com">minjimwu@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
